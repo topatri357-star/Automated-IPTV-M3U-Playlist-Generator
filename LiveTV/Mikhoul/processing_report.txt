@@ -1,29 +1,29 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-02 15:49:17
+Generated: 2026-12-03 20:20:39
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3004
-Total Channels Found: 1173
+Total Lines Processed: 2998
+Total Channels Found: 1170
 Parsing Errors: 0
-Urls Validated: 940
-Active Urls: 704
-Geo Blocked Urls: 100
-Validation Time: 173.29131960868835
-Inactive By Error: {'http_404': 113, 'http_400': 8, 'http_502': 1, 'inactive': 44, 'invalid_content': 16, 'http_503': 8, 'http_500': 2, 'http_504': 4, 'http_429': 40}
-Total Processing Time: 182.13008666038513
-Final Channel Count: 704
+Urls Validated: 937
+Active Urls: 722
+Geo Blocked Urls: 109
+Validation Time: 173.17678594589233
+Inactive By Error: {'http_404': 113, 'http_400': 8, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 4, 'http_500': 1, 'http_429': 20}
+Total Processing Time: 179.38002800941467
+Final Channel Count: 722
 Source Urls Processed: 8
 Total Skipped Urls: 107
 
 CHANNEL DISTRIBUTION
 --------------------
-Uncategorized: 100 channels
+Uncategorized: 108 channels
 Music: 52 channels
 Cinéma: 48 channels
-Sports: 44 channels
+Sports: 43 channels
 Généraliste: 30 channels
 Divertissement: 25 channels
 Kids: 23 channels
@@ -69,11 +69,15 @@ Locale: 3 channels
 Télé réalité: 3 channels
 Outdoor: 3 channels
 Sci-Fi & Action: 3 channels
+Reality: 3 channels
+Daytime TV: 3 channels
 Découverte: 2 channels
 Classic;Comedy: 2 channels
+Anime & Gaming, Kids & Family: 2 channels
+True Crime: 2 channels
 Educatif: 1 channels
-Réréalité: 1 channels
 Film: 1 channels
+Réréalité: 1 channels
 Comedie: 1 channels
 Affaires Publiques: 1 channels
 Thématique: 1 channels
@@ -84,22 +88,23 @@ Etrangère: 1 channels
 Education;Kids: 1 channels
 Legislative: 1 channels
 Animation;Kids: 1 channels
-Auto: 1 channels
 Comedy;Movies: 1 channels
 Classic;Movies: 1 channels
 Outdoor;Sports: 1 channels
 Documentary;Series: 1 channels
+Auto: 1 channels
 Comedy;Series: 1 channels
 Shop: 1 channels
-Weather: 1 channels
 Relax: 1 channels
+Weather: 1 channels
+Hit TV: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 8 channels
 HTTP 404 Errors: 113 channels
-HTTP 429 Errors: 40 channels
-HTTP 500 Errors: 2 channels
+HTTP 429 Errors: 20 channels
+HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 4 channels
