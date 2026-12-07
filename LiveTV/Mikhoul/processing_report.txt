@@ -1,6 +1,6 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-06 01:17:15
+Generated: 2026-12-07 01:31:59
 ============================================================
 
 PROCESSING STATISTICS
@@ -9,20 +9,20 @@ Total Lines Processed: 3006
 Total Channels Found: 1174
 Parsing Errors: 0
 Urls Validated: 941
-Active Urls: 695
-Geo Blocked Urls: 100
-Validation Time: 168.61598110198975
-Inactive By Error: {'http_404': 114, 'http_400': 8, 'invalid_content': 16, 'inactive': 43, 'http_502': 1, 'http_503': 8, 'http_504': 5, 'http_500': 1, 'http_429': 50}
-Total Processing Time: 174.5711236000061
-Final Channel Count: 695
+Active Urls: 648
+Geo Blocked Urls: 84
+Validation Time: 164.43687295913696
+Inactive By Error: {'http_404': 114, 'http_400': 8, 'inactive': 43, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 5, 'http_500': 1, 'http_429': 97}
+Total Processing Time: 170.00414848327637
+Final Channel Count: 648
 Source Urls Processed: 8
 Total Skipped Urls: 107
 
 CHANNEL DISTRIBUTION
 --------------------
-Uncategorized: 92 channels
 Music: 52 channels
 Cinéma: 49 channels
+Uncategorized: 48 channels
 Sports: 43 channels
 Généraliste: 30 channels
 Divertissement: 25 channels
@@ -68,36 +68,35 @@ Style de vie/Pratique: 3 channels
 Locale: 3 channels
 Télé réalité: 3 channels
 Outdoor: 3 channels
-Sci-Fi & Action: 3 channels
 Découverte: 2 channels
 Classic;Comedy: 2 channels
 Educatif: 1 channels
+Réréalité: 1 channels
 Comedie: 1 channels
 Film: 1 channels
-Réréalité: 1 channels
-Affaires Publiques: 1 channels
-Cuisine: 1 channels
 Thématique: 1 channels
 Quebec TV: 1 channels
+Cuisine: 1 channels
+Affaires Publiques: 1 channels
 Etrangère: 1 channels
 Education;Kids: 1 channels
-Animation;Kids: 1 channels
 Legislative: 1 channels
+Animation;Kids: 1 channels
+Classic;Movies: 1 channels
 Comedy;Movies: 1 channels
-Documentary;Series: 1 channels
 Auto: 1 channels
 Outdoor;Sports: 1 channels
-Classic;Movies: 1 channels
-Weather: 1 channels
-Relax: 1 channels
+Documentary;Series: 1 channels
 Comedy;Series: 1 channels
 Shop: 1 channels
+Weather: 1 channels
+Relax: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 8 channels
 HTTP 404 Errors: 114 channels
-HTTP 429 Errors: 50 channels
+HTTP 429 Errors: 97 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
