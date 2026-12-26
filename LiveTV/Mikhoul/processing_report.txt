@@ -1,6 +1,6 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2026-12-25 23:36:25
+Generated: 2026-12-26 23:03:14
 ============================================================
 
 PROCESSING STATISTICS
@@ -9,18 +9,18 @@ Total Lines Processed: 3037
 Total Channels Found: 1218
 Parsing Errors: 0
 Urls Validated: 985
-Active Urls: 737
-Geo Blocked Urls: 132
-Validation Time: 168.39448738098145
-Inactive By Error: {'http_404': 127, 'http_400': 7, 'inactive': 45, 'invalid_content': 16, 'http_502': 1, 'http_503': 8, 'http_504': 2, 'http_500': 1, 'http_429': 41}
-Total Processing Time: 174.01788449287415
-Final Channel Count: 737
+Active Urls: 776
+Geo Blocked Urls: 147
+Validation Time: 165.1795299053192
+Inactive By Error: {'http_404': 128, 'http_400': 7, 'inactive': 44, 'invalid_content': 16, 'http_502': 1, 'http_504': 2, 'http_503': 8, 'http_500': 1, 'http_429': 2}
+Total Processing Time: 171.0252137184143
+Final Channel Count: 776
 Source Urls Processed: 8
 Total Skipped Urls: 110
 
 CHANNEL DISTRIBUTION
 --------------------
-Uncategorized: 69 channels
+Uncategorized: 110 channels
 Music: 53 channels
 Cinéma: 49 channels
 Sports: 48 channels
@@ -71,7 +71,6 @@ Classic;Movies: 3 channels
 Nouveau sur Pluto TV: 3 channels
 Sci-Fi & Action: 3 channels
 Reality: 3 channels
-History & Science: 3 channels
 Découverte: 2 channels
 Locale: 2 channels
 Classic;Comedy: 2 channels
@@ -81,16 +80,17 @@ Anime & Gaming, Kids & Family: 2 channels
 True Crime: 2 channels
 Drama TV: 2 channels
 Hit TV, True Crime: 2 channels
+History & Science: 2 channels
 Educatif: 1 channels
-Réréalité: 1 channels
-Comedie: 1 channels
 Film: 1 channels
+Comedie: 1 channels
+Réréalité: 1 channels
 Affaires Publiques: 1 channels
-Cuisine: 1 channels
 Thématique: 1 channels
 Quebec TV: 1 channels
-Etrangère: 1 channels
+Cuisine: 1 channels
 Sport: 1 channels
+Etrangère: 1 channels
 Education;Kids: 1 channels
 Legislative: 1 channels
 Animation;Kids: 1 channels
@@ -105,18 +105,17 @@ Relax: 1 channels
 Hit TV: 1 channels
 Hit TV, Game Shows: 1 channels
 Drama TV, Movies: 1 channels
-International: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 7 channels
-HTTP 404 Errors: 127 channels
-HTTP 429 Errors: 41 channels
+HTTP 404 Errors: 128 channels
+HTTP 429 Errors: 2 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
 HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 2 channels
-Inactive: 45 channels
+Inactive: 44 channels
 Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
