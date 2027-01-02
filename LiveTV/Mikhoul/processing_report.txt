@@ -1,31 +1,31 @@
 M3U Collector Processing Report
 Country: Mikhoul
-Generated: 2027-01-01 00:57:29
+Generated: 2027-01-02 00:57:47
 ============================================================
 
 PROCESSING STATISTICS
 -------------------------
-Total Lines Processed: 3005
-Total Channels Found: 1202
+Total Lines Processed: 2999
+Total Channels Found: 1199
 Parsing Errors: 0
-Urls Validated: 972
-Active Urls: 281
-Geo Blocked Urls: 28
-Validation Time: 108.90121984481812
-Inactive By Error: {'http_404': 83, 'http_429': 529, 'http_400': 7, 'inactive': 41, 'invalid_content': 17, 'http_502': 1, 'http_504': 2, 'http_503': 10, 'http_500': 1}
-Total Processing Time: 115.35078954696655
-Final Channel Count: 281
+Urls Validated: 970
+Active Urls: 307
+Geo Blocked Urls: 83
+Validation Time: 109.88833284378052
+Inactive By Error: {'http_429': 531, 'http_404': 56, 'http_400': 7, 'inactive': 41, 'invalid_content': 16, 'http_502': 1, 'http_504': 2, 'http_503': 8, 'http_500': 1}
+Total Processing Time: 116.00459694862366
+Final Channel Count: 307
 Source Urls Processed: 8
 Total Skipped Urls: 110
 
 CHANNEL DISTRIBUTION
 --------------------
 Uncategorized: 48 channels
+General: 38 channels
+Généraliste: 30 channels
 Music: 30 channels
-General: 26 channels
-Cinéma: 24 channels
-Actualités: 17 channels
-Généraliste: 17 channels
+Cinéma: 21 channels
+Actualités: 19 channels
 TNT: 14 channels
 News: 12 channels
 Sport Multiplex: 11 channels
@@ -47,33 +47,35 @@ Classic;Movies: 2 channels
 General;Public: 2 channels
 Educatif: 1 channels
 Réréalité: 1 channels
-Comedie: 1 channels
 Film: 1 channels
+Comedie: 1 channels
 Affaires Publiques: 1 channels
+Cuisine: 1 channels
 Quebec TV: 1 channels
+Thématique: 1 channels
 Sport: 1 channels
 Etrangère: 1 channels
 Movies: 1 channels
 Animation: 1 channels
 Movies;Series: 1 channels
 Legislative: 1 channels
-Animation;Kids: 1 channels
 Education;Kids: 1 channels
-Shop: 1 channels
+Animation;Kids: 1 channels
 Outdoor;Sports: 1 channels
 Relax: 1 channels
+Shop: 1 channels
 
 VALIDATION FAILURE BREAKDOWN
 ----------------------------
 HTTP 400 Errors: 7 channels
-HTTP 404 Errors: 83 channels
-HTTP 429 Errors: 529 channels
+HTTP 404 Errors: 56 channels
+HTTP 429 Errors: 531 channels
 HTTP 500 Errors: 1 channels
 HTTP 502 Errors: 1 channels
-HTTP 503 Errors: 10 channels
+HTTP 503 Errors: 8 channels
 HTTP 504 Errors: 2 channels
 Inactive: 41 channels
-Invalid Content: 17 channels
+Invalid Content: 16 channels
 
 SKIPPED URLS (Invalid, Non-HTTP, or Duplicate)
 ---------------------------------------------
